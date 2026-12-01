@@ -135,7 +135,7 @@ jobs:
 
       - name: Guardar trazas si algo falla
         if: failure()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: playwright-trazas
           path: frontend/test-results/
